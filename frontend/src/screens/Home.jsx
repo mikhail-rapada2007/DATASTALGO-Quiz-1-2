@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import BlogCard from '../components/BlogCard';
-import { topData, bottomBadges, blogPosts } from '../data/homeData';
+import { topData, bottomBadges, blogPosts, leadership } from '../data/homeData';
 
 function Home() {
   return (
@@ -44,7 +44,7 @@ function Home() {
           <div className="row text-center g-3">
             {bottomBadges.map((badge) => (
               <div className="col-12 col-sm-6 col-md-6 col-lg-3" key={badge.id}>
-                <span className="small text-muted">
+                <span className="small text-dark">
                   <span className="me-2 text-dark">{badge.icon}</span>
                   {badge.label}
                 </span>
@@ -77,6 +77,45 @@ function Home() {
                 <BlogCard post={post} />
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+
+      <section className="py-5 hero-cream border-top">
+        <div className="container py-2">
+          <div className="row g-4 g-lg-5 align-items-center">
+            <div className="col-12 col-md-5 col-lg-4">
+              <div className="bg-secondary-subtle overflow-hidden border">
+                <img
+                  src={leadership.imageSrc}
+                  alt={leadership.name}
+                  className="w-100 h-100 object-fit-cover"
+                />
+              </div>
+            </div>
+
+            <div className="col-12 col-md-7 col-lg-8">
+              <p className="small text-uppercase text-gold fw-semibold mb-2">
+                {leadership.eyebrow}
+              </p>
+              <h2 className="h2 fw-normal text-dark hero-serif mb-1">
+                Meet Our Team
+              </h2>
+              <p className="small text-uppercase text-dark mb-3">
+                {leadership.name} — {leadership.role}
+              </p>
+              <p className="text-dark lh-lg mb-3">{leadership.bio}</p>
+              <p className="small text-dark lh-lg mb-4">
+                {leadership.staffCopy}
+              </p>
+              <Link
+                to="/about"
+                className="btn btn-outline-dark btn-sm rounded-0 text-uppercase px-4 py-2"
+              >
+                More About Us →
+              </Link>
+            </div>
           </div>
         </div>
       </section>
