@@ -6,7 +6,7 @@ function truncateText(text, maxLength = 110) {
   return fullText.slice(0, maxLength).trimEnd() + '...';
 }
 
-function BlogCard({ post }) {
+function BlogCard({ post, onReadMore }) {
   return (
     <div className="card h-100 rounded-0 border">
       <div className="ratio ratio-16x9 bg-secondary-subtle overflow-hidden">
@@ -25,12 +25,23 @@ function BlogCard({ post }) {
         <p className="small text-muted flex-grow-1 mb-3">
           {truncateText(post.content, 110)}
         </p>
-        <Link
-          to="/blog"
-          className="small text-dark text-uppercase text-decoration-none fw-semibold"
-        >
-          Read More →
-        </Link>
+
+        {onReadMore ? (
+          <button
+            type="button"
+            onClick={() => onReadMore(post)}
+            className="btn btn-link p-0 text-start small text-dark text-uppercase text-decoration-none fw-semibold"
+          >
+            Read More →
+          </button>
+        ) : (
+          <Link
+            to="/blog"
+            className="small text-dark text-uppercase text-decoration-none fw-semibold"
+          >
+            Read More →
+          </Link>
+        )}
       </div>
     </div>
   );
