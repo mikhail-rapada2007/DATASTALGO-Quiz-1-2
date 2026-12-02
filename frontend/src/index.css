@@ -34,3 +34,32 @@
 .hero-cream {
   background-color: #ede5da;
 }
+
+.text-gold {
+  color: #c5b388;
+}
+
+.border-gold {
+  border-color: rgba(197, 179, 136, 0.4);
+}
+
+.btn-gold {
+  background-color: #c5b388;
+  color: #1a1a1a;
+  border: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-gold:hover {
+  background-color: #b39f72;
+}
+
+.footer-input {
+  background-color: #2b3035;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+.footer-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
