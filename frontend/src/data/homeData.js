@@ -60,3 +60,14 @@ export const blogPosts = [
     imageSrc: '/blog-3.jpg',
   },
 ];
+
+export const leadership = {
+  eyebrow: '— Medical Leadership',
+  title: 'Our Professional Leader',
+  name: 'Dr. Emehly Sevilla (Dr. Em)',
+  role: 'Founder & Medical Director • MD, RN, Licensed Laser Practitioner',
+  imageSrc: '/drEmehly.jpeg',
+  bio: 'Certified by the American Academy of Aesthetic Medicine and an Associate Fellow of the Philippine Academy of Aesthetic Surgery and Age Management Medicine, Dr. Em brings extensive clinical experience in aesthetics, anti-aging medicine, and holistic wellness. Recognized for her expertise, she is regularly invited by media and industry organizations for talks and judging panels.',
+  staffCopy:
+    'Our dynamic, professional, and highly trained medical staff are dedicated purely to the administration of aesthetic care to help our patients achieve visible and optimal results across every stage of consultation, treatment, and recovery.',
+};
