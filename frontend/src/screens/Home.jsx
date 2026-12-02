@@ -54,34 +54,6 @@ function Home() {
         </div>
       </section>
 
-      <section className="py-5 bg-white">
-        <div className="container py-4">
-          <div className="d-flex justify-content-between align-items-end mb-4">
-            <div>
-              <p className="text-uppercase small text-muted mb-1">Journal</p>
-              <h2 className="h3 fw-normal text-dark mb-0 hero-serif">
-                Latest from the Blog
-              </h2>
-            </div>
-            <Link
-              to="/blog"
-              className="text-dark text-uppercase small text-decoration-none border-bottom border-dark pb-1"
-            >
-              View All Posts
-            </Link>
-          </div>
-
-          <div className="row g-4">
-            {blogPosts.map((post) => (
-              <div className="col-12 col-sm-6 col-md-6 col-lg-4" key={post.id}>
-                <BlogCard post={post} />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-
       <section className="py-5 hero-cream border-top">
         <div className="container py-2">
           <div className="row g-4 g-lg-5 align-items-center">
@@ -119,8 +91,40 @@ function Home() {
           </div>
         </div>
       </section>
+     
+      <section className="py-5 bg-white">
+        <div className="container py-4">
+          <div className="d-flex justify-content-between align-items-end mb-4">
+            <div>
+              <p className="text-uppercase small text-muted mb-1">Journal</p>
+              <h2 className="h3 fw-normal text-dark mb-0 hero-serif">
+                Latest from the Blog
+              </h2>
+            </div>
+            <Link
+              to="/blog"
+              className="text-dark text-uppercase small text-decoration-none border-bottom border-dark pb-1"
+            >
+              View All Posts
+            </Link>
+          </div>
+
+          <div className="row g-4">
+            {blogPosts.map((post) => (
+              <div className="col-12 col-sm-6 col-md-6 col-lg-4" key={post.id}>
+                <BlogCard post={post} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
+
+    
   );
+  
 }
+     
+
 
 export default Home;

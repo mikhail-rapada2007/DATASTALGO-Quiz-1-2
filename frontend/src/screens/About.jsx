@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { aboutStory, aboutStats } from '../data/aboutUsData';
+import { aboutStory, aboutStats } from '../data/aboutusData';
 
 function About() {
   return (
