@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import 'bootswatch/dist/lux/bootstrap.min.css'
 import './App.css'
 
 function App() {
