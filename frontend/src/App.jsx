@@ -1,13 +1,28 @@
-import { useState } from 'react'
-import './App.css'
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Navbar from './components/Navbar';
+import Home from './screens/Home';
+import Shop from './screens/Shop';
+import Clinics from './screens/Clinics';
+import Treatments from './screens/Treatments';
+import Blog from './screens/Blog';
+import About from './screens/About';
 
 function App() {
-
   return (
-    <div>
-      Hello World
-    </div>
-  )
+    <BrowserRouter>
+      <Navbar />
+      <main>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/shop" element={<Shop />} />
+          <Route path="/clinics" element={<Clinics />} />
+          <Route path="/treatments" element={<Treatments />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/about" element={<About />} />
+        </Routes>
+      </main>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
