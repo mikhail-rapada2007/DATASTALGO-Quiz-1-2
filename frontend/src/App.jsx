@@ -6,6 +6,7 @@ import Clinics from './screens/Clinics';
 import Treatments from './screens/Treatments';
 import Blog from './screens/Blog';
 import About from './screens/About';
+import Footer from './components/Footer';
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
           <Route path="/about" element={<About />} />
         </Routes>
       </main>
+      <Footer />
     </BrowserRouter>
   );
 }
