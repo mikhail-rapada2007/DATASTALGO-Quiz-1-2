@@ -29,10 +29,10 @@ Operating across two Metro Manila branches (**Ortigas – Rockwell Business Cent
 | :--- | :--- | :--- |
 | `/` | **Home** | Landing page with a banner and consultation call-to-action, clinical trust badges, a **Meet Our Team**, and a **Latest from the Blog** preview. |
 | `/shop` | **Shop** | Skincare and wellness product catalog built from reusable product cards and dummy data. |
-| `/product` | **Product Details** | Detail page for a single product, found by its slug. |
+| `/product` | **Products** | Serves both as list and detailed page for products. |
 | `/clinics` | **Clinics** | Directory of the **Ortigas (Rockwell)** and **BGC (Grand Hamptons)** branches with operating hours, contact details, responsive Google Maps embeds, and a non-functional consultation inquiry form. |
 | `/treatments` | **Treatments** | **Standard vs. Elite** tab toggle, a real-time search bar, and expandable accordions in a responsive 3-column grid. |
-| `/blog` | **Blog** | Editorial journal of skincare guides and clinic insights using reusable `BlogCard` components. |
+| `/blog` | **Blog** | Editorial journal using reusable `BlogCard` components. |
 | `/about` | **About Us** | Brand story, key clinic statistics, and medical philosophy, with links to treatments and bookings. |
 | `/contact` | **Contact** | Contact details and inquiry information. |
 | `*` | **Not Found** | Fallback page for unknown URLs. |
@@ -92,7 +92,7 @@ git --version
    npm run dev
    ```
 
-5. Open the local URL shown in the terminal (typically http://localhost:5173). Hold `Ctrl` (Windows) or `Cmd` (macOS) and click it to open it in your browser.
+5. Open the local URL shown in the terminal (usually http://localhost:5173). Hold `Ctrl` (Windows) or `Cmd` (macOS) and click it to open it in your browser.
 
 ---
 
@@ -100,4 +100,4 @@ git --version
 ## Assets & Credits
 
 - Business information, product details, and images are based on https://vineaesthetics.com/.
-- All product, team, clinic, and blog data in `src/data/` is dummy data and is taken inspiration from the original website for this project.
+- All product, team, clinic, and blog data is dummy data and is taken inspiration from the original website for this project.
