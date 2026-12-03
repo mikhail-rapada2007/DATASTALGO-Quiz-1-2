@@ -62,9 +62,9 @@ npm -v
 git --version
 ```
 
-### Installation
+### Installation Instructions
 
-1. Clone the repository:
+1. Open PowerShell (Windows) or Terminal (Mac) and clone the repository:
 
    ```bash
    git clone https://github.com/mikhail-rapada2007/DATASTALGO-Quiz-1-2.git
