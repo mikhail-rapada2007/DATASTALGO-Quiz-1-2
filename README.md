@@ -89,9 +89,9 @@ git --version
 2. Go into the project folder:
 
    ```bash
+   cd DATASTALGO-Quiz-1-2
    cd frontend
    ```
-
    On Windows, use `\` instead of `/` if your terminal requires it. If `package.json` is in the root folder instead of `frontend`, run `cd <repository-folder>` instead.
 
 3. Install dependencies:
