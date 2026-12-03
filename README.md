@@ -29,7 +29,7 @@ Operating across two Metro Manila branches (**Ortigas – Rockwell Business Cent
 | :--- | :--- | :--- |
 | `/` | **Home** | Landing page with a banner and consultation call-to-action, clinical trust badges, a **Meet Our Team**, and a **Latest from the Blog** preview. |
 | `/shop` | **Shop** | Skincare and wellness product catalog built from reusable product cards and dummy data. |
-| `/product/:slug` | **Product Details** | Detail page for a single product, found by its slug. |
+| `/product` | **Product Details** | Detail page for a single product, found by its slug. |
 | `/clinics` | **Clinics** | Directory of the **Ortigas (Rockwell)** and **BGC (Grand Hamptons)** branches with operating hours, contact details, responsive Google Maps embeds, and a non-functional consultation inquiry form. |
 | `/treatments` | **Treatments** | **Standard vs. Elite** tab toggle, a real-time search bar, and expandable accordions in a responsive 3-column grid. |
 | `/blog` | **Blog** | Editorial journal of skincare guides and clinic insights using reusable `BlogCard` components. |
@@ -46,20 +46,6 @@ Operating across two Metro Manila branches (**Ortigas – Rockwell Business Cent
 - **Routing:** React Router DOM
 - **Styling:** Bootstrap classes with the **Flatly** Bootswatch theme, plus a small amount of custom CSS
 - **Data:** Modular dummy data files in `src/data/.`
-
-
-## Project Structure
-
-```
-frontend/
-├── public/
-└── src/
-    ├── components/   # Reusable components (NavigationBar, cards, etc.)
-    ├── screens/      # One file per page
-    ├── data/         # Dummy data
-    ├── App.jsx
-    └── main.jsx
-```
 
 ---
 
@@ -92,7 +78,7 @@ git --version
    cd DATASTALGO-Quiz-1-2
    cd frontend
    ```
-   On Windows, use `\` instead of `/` if your terminal requires it. If `package.json` is in the root folder instead of `frontend`, run `cd <repository-folder>` instead.
+   On Windows, use `\` instead of `/` if your terminal requires it.
 
 3. Install dependencies:
 
