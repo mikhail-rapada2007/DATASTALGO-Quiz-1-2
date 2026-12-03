@@ -28,13 +28,11 @@ Operating across two Metro Manila branches (**Ortigas – Rockwell Business Cent
 | Route | Screen | Description |
 | :--- | :--- | :--- |
 | `/` | **Home** | Landing page with a banner and consultation call-to-action, clinical trust badges, a **Meet Our Team**, and a **Latest from the Blog** preview. |
-| `/shop` | **Shop** | Skincare and wellness product catalog built from reusable product cards and dummy data. |
-| `/product` | **Products** | Serves both as list and detailed page for products. |
+| `/shop` | **Shop** | Serves both as list and detailed page for products. |
 | `/clinics` | **Clinics** | Directory of the **Ortigas (Rockwell)** and **BGC (Grand Hamptons)** branches with operating hours, contact details, responsive Google Maps embeds, and a non-functional consultation inquiry form. |
 | `/treatments` | **Treatments** | **Standard vs. Elite** tab toggle, a real-time search bar, and expandable accordions in a responsive 3-column grid. |
 | `/blog` | **Blog** | Editorial journal using reusable `BlogCard` components. |
 | `/about` | **About Us** | Brand story, key clinic statistics, and medical philosophy, with links to treatments and bookings. |
-| `/contact` | **Contact** | Contact details and inquiry information. |
 | `*` | **Not Found** | Fallback page for unknown URLs. |
 
 ---
