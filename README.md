@@ -4,8 +4,6 @@
 
 A responsive single-page application (SPA) built with **React**, **Vite**, and **Bootstrap / Bootswatch** that modernizes the website of **The Vine Holistic Medical Aesthetics & Spa**.
 
-**Original website:** https://vineaesthetics.com/
-
 ---
 
 ## Small Background About the Business
@@ -85,13 +83,13 @@ git --version
 1. Clone the repository:
 
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/mikhail-rapada2007/DATASTALGO-Quiz-1-2.git
    ```
 
 2. Go into the project folder:
 
    ```bash
-   cd <repository-folder>/frontend
+   cd frontend
    ```
 
    On Windows, use `\` instead of `/` if your terminal requires it. If `package.json` is in the root folder instead of `frontend`, run `cd <repository-folder>` instead.
@@ -112,6 +110,8 @@ git --version
 
 ---
 
+
 ## Assets & Credits
 
-- Business information, product details, and images are based on
+- Business information, product details, and images are based on https://vineaesthetics.com/.
+- All product, team, clinic, and blog data in `src/data/` is dummy data and is taken inspiration from the original website for this project.
