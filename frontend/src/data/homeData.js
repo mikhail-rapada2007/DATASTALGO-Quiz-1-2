@@ -30,7 +30,7 @@ export const blogPosts = [
     'Today, she is recognized for her work in aesthetics, anti-aging, and regenerative medicine, while also building clinics, mentoring professionals, and helping introduce emerging technologies to the country. But behind those achievements is a story of persistence that began long before the recognition arrived.' +
     'From Nursing to a Bigger Medical Dream. Emehly first completed her nursing degree and passed the nursing board examinations. At a time when many nurses from her batch were finding opportunities overseas, she made a different decision. Instead of immediately pursuing an international nursing career, she chose to continue her education and enter medical school.' +
     'That decision came with significant personal and financial challenges. During her third year of medical school, her father became permanently disabled, leaving the family without the financial support she had relied on to continue her studies.',
-    imageSrc: '/blog-1.jpg',
+    imageSrc: '/blog-1.png',
   },
 
   {
@@ -43,7 +43,7 @@ export const blogPosts = [
       'There are milestones that deserve more than a passing mention. For Vine Aesthetics, its recognition at the Legacy Awards 2026 was one of them.' +
       'Held on October 26 at The Grand Ballroom of Okada Manila, the evening brought together some of the country’s most prominent business leaders, entrepreneurs, and personalities for a celebration of achievement and influence. Among the distinguished awardees was Vine Aesthetics, marking 13 years in an industry where innovation never stands still and trust is everything.' +
       'For the occasion, Founder and CEO Dr. Emehly Sevilla arrived in a beautiful white gown, bringing an understated elegance to the evening. Her team was equally dressed for the occasion, turning the celebration into a proud moment for the entire Vine Aesthetics family. It was a picture of a brand coming together, not just to receive recognition, but to celebrate the people who helped make it possible. And that distinction matters.',
-    imageSrc: '/blog-2.jpg',
+    imageSrc: '/blog-1.png',
   },
   {
     id: 3,
@@ -57,7 +57,7 @@ export const blogPosts = [
       '“I don’t need anything.”'+
       '“Just save your money.”' +
       'And maybe they mean it. Most fathers won’t ask for much on Father’s Day. But behind that response is someone who has spent years putting everyone else’s needs ahead of their own. The father who woke up before everyone else to get to work on time. The dad who missed family gatherings because he had to provide. The grandfather who still checks in on his children, even though they’re grown adults with families of their own. The single father trying to be both mom and dad at the same time. They rarely ask for recognition. They simply keep showing up. That’s why more people are moving away from traditional Father’s Day gifts and choosing experiences instead.',
-    imageSrc: '/blog-3.jpg',
+    imageSrc: '/blog-1.png',
   },
 ];
 
@@ -66,7 +66,7 @@ export const leadership = {
   title: 'Our Professional Leader',
   name: 'Dr. Emehly Sevilla (Dr. Em)',
   role: 'Founder & Medical Director • MD, RN, Licensed Laser Practitioner',
-  imageSrc: '/drEmehly.jpeg',
+  imageSrc: '/drEmehly.jpg',
   bio: 'Certified by the American Academy of Aesthetic Medicine and an Associate Fellow of the Philippine Academy of Aesthetic Surgery and Age Management Medicine, Dr. Em brings extensive clinical experience in aesthetics, anti-aging medicine, and holistic wellness. Recognized for her expertise, she is regularly invited by media and industry organizations for talks and judging panels.',
   staffCopy:
     'Our dynamic, professional, and highly trained medical staff are dedicated purely to the administration of aesthetic care to help our patients achieve visible and optimal results across every stage of consultation, treatment, and recovery.',
